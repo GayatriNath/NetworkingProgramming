@@ -8,7 +8,7 @@ public class GetNetworkInterface {
             NetworkInterface ni= interfaces.nextElement();
             System.out.println(ni);
         }
-        
+         
     }
     
 }
